@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0", 
+    "configurations": [
+        {
+            "name": "FastAPI Debug",
+            "type": "python",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": [
+                "main:app",
+                "--reload"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "python": "C:/Users/Entym Ashik Sali/source/repos/Personal/Langchain Projects/langchain Agent/capstone-code/.venv/Scripts/python.exe"
+        }
+    ]
+}

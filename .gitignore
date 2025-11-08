@@ -1,0 +1,4 @@
+.env
+
+  git config --global user.email "ashik.salih@gmail.com"
+  git config --global user.name "ashik-ms"

@@ -1,0 +1,19 @@
+{
+  "name": "vue-app",
+  "version": "1.0.0",
+  "description": "A simple Vue.js app mirroring the React app",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "incomplete-json-parser": "^1.1.4",
+    "vue": "^3.3.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.3",
+    "vite": "^4.3.9"
+  }
+}
